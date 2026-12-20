@@ -1,6 +1,6 @@
-# RepoCopilot-Lite
+# RepoCopilot-Lite（OUTDATED)
 
-RAG test （for me，no others）
+RAG test 
 
 ##运行步骤
 1.创建并激活虚拟环境，依赖装好
